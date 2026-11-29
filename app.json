@@ -55,6 +55,12 @@
         "projectId": "7d15f6d2-5bee-4e17-b909-7943542282ca"
       }
     },
-    "owner": "nacatamalitosoft"
+    "owner": "nacatamalitosoft",
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/7d15f6d2-5bee-4e17-b909-7943542282ca"
+    }
   }
 }
